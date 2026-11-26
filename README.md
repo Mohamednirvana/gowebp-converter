@@ -13,6 +13,14 @@
 - **EXIF Auto-Orientation & Resizing:** Automatically rotates portrait photos via EXIF orientation tags before stripping metadata, plus width, height, percentage, or bounding-box resizing.
 - **Multilingual & RTL Ready:** Full interface support for **English (`en`)**, **French (`fr`)**, and **Arabic (`ar`, `dir="rtl"`)**.
 
+## Use Cases
+
+<!-- USE_CASES_START -->
+- **General JPG to WebP Batch Converter:** [https://gowebp.pages.dev/](https://gowebp.pages.dev/)
+- **Shopify JPG to WebP:** [https://gowebp.pages.dev/jpg-to-webp-for-shopify](https://gowebp.pages.dev/jpg-to-webp-for-shopify) — Pre-optimize Shopify product photos (2048×2048 px at quality 80–85), collection thumbnails (1024×1024 px), hero banners (1920 px), and lossless VP8L logos privately before upload.
+- **WordPress JPG to WebP:** [https://gowebp.pages.dev/jpg-to-webp-for-wordpress](https://gowebp.pages.dev/jpg-to-webp-for-wordpress) — Batch convert JPG to WebP for WordPress 5.8+ and WooCommerce without PHP timeouts, server CPU spikes, or monthly plugin compression fees.
+- **Offline Safari WebP:** [https://gowebp.pages.dev/offline-jpg-to-webp-safari](https://gowebp.pages.dev/offline-jpg-to-webp-safari) — Local macOS and iOS Safari conversion powered by self-hosted libwebp WebAssembly SIMD/portable fallback with lossless VP8L and batch ZIP export.
+<!-- USE_CASES_END -->
 ## Links
 
 - **Try Go WebP Live:** [https://gowebp.pages.dev/](https://gowebp.pages.dev/)
